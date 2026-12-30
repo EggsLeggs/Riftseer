@@ -62,7 +62,7 @@
     "kysely": "0.28.17",
     "pg": "^8.20.0"
   },
-  "packageManager": "bun@1.4.1",
+  "packageManager": "bun@1.4.4",
   "engines": {
     "bun": ">=1.3"
   }
